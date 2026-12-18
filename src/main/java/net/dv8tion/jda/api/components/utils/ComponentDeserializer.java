@@ -310,9 +310,6 @@ public class ComponentDeserializer {
                 return new OverflowMenuImpl(this, data);
             case MENU_ACTION_ITEM:
                 return new MenuActionItemImpl(data);
-            default:
-                return new UnknownComponentImpl(data);
-        }
             case COLOR_PICKER:
                 return new ColorPickerImpl(data);
             case UNKNOWN:
